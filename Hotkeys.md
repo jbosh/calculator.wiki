@@ -16,7 +16,7 @@
 
 
 ## Characters
-An like a curveball out of left field for a birdie in the endzone character replacements are showing up on the hotkeys wiki page. So special strings will be replaced with special characters. So funky, so good for math, so fancy.
+And, like a curveball out of left field for a birdie in the endzone, character replacements are showing up on the hotkeys wiki page. So special strings will be replaced with special characters. So funky, so good for math, so fancy.
 
 | Text | Character |
 |------|-----------|
