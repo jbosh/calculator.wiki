@@ -1,0 +1,27 @@
+# Syntax
+
+## Calculator
+Regular - 20 = 20 <br/>
+Hex - 0x0123456789abcdef = 81,985,529,216,486,895 _case insensitive_<br/>
+Binary - 0b0100101 = 37 <br/>
+Scientific - 20e2 = 2,000 _case insensitive_<br/>
+<br/>
+There is also a setting to make the ^ operator be either xor or raised to a power.<br/>
+2^2 = 4 or 2**2 = 4<br/>
+Or when doing xor<br/>
+2^1 = 3<br/>
+2**1 = 2 always.
+
+### Commas
+You can use commas wherever you want, they just get dropped.<br/>
+20,10381401 = 20,103,813,01 = 2,010,381,301 <br/>
+0x10424984 = 0x1042,4984<br/>
+
+### Implicit Parentheses
+Sometimes parentheses are generated for you.<br/>
+Say you're halfway through typing and you wanna multiply something by a big number at the end.<br/>
+13+12*17**2 = 3,481<br/>
+Just add a parenthesis at the end!<br/>
+13+12*17**2)12 = 3,481 * 12 = 41,772<br/>
+The calculator will automatically put any stray parenthesis at the very beginning of the line.
+
