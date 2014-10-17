@@ -25,6 +25,14 @@ Just add a parenthesis at the end!<br/>
 13+12*17**2)12 = 3,481 * 12 = 41,772<br/>
 The calculator will automatically put any stray parenthesis at the very beginning of the line.
 
+## Implicit Multiplication
+You can use implicit multiplication to avoid typing. <br/>
+2sin(3) = 0.1 -> 2 * sin (3) <br/>
+This works on variables too (assuming the number comes first).<br/>
+4c = 1,199,169,832<br/>
+c4 = NaN though because c4 can be a variable.<br/>
+c 4 = 1,199,169,832 because the space lets the calculator know it's not a single token.<br/>
+
 ## Vectors
 {1;1;2} = you know what this equals.<br/>
 {1;1;{2;3}} is a vector you can use. Good luck mathing it though. <br/>
