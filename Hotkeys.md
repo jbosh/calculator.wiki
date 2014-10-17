@@ -1,4 +1,4 @@
-# New Windows
+## New Windows
 - F1 - Help. It's pretty old and not useful.
 - F2 - Options. These are the default settings for a new row.
 - F3 - Copy Paste Helpers. When you copy paste into the calculator, you can automagically convert text to calculator text. So copying text from a Visual Studio watch window can just convert to variable = value without having to translate.
@@ -8,3 +8,23 @@
 - Ctrl + Shift + 'c' - Copy all rows.
 - Ctrl + Shift + 'v' - Paste a new row per new line in your clipboard.
 - Escape - Does what the key says. Escapes the abyss that is the calculator.
+
+## Characters
+An like a curveball out of left field for a birdie in the endzone character replacements are showing up on the hotkeys wiki page. So special strings will be replaced with special characters. So funky, so good for math, so fancy.
+
+| Text | Character |
+|------|-----------|
+| \pi  | π         |
+| \mu  | μ         |
+| \Theta   | Θ      |
+| \theta   | θ      |
+| \snowman | ☃ (holy cow a snowman?!?!)    |
+| \Omega   | Ω      |
+| \omega   | ѡ      |
+| \alpha   | ɑ      |
+| \Beta    | Β      |
+| \beta    | β      |
+| \gamma   | γ      |
+| \delta   | δ      |
+| \Delta   | Δ      |
+| \micro   | µ      |
