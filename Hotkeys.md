@@ -12,6 +12,7 @@
 - Escape - Does what the key says. Escapes the abyss that is the calculator.
 - Ctrl + Shift + Del - Clear all fields in the calculator.
 - Click on answer - Copies the answer into the clipboard.
+- Middle click answer - Cycle through hex, decimal, binary, scientific.
 
 
 ## Characters
