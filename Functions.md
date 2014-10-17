@@ -1,0 +1,16 @@
+- sin, cos, tan - Trig functions.
+- asin, acos, atan - More trig functions.
+- abs - Using pipes is ambiguous, so you gotta use this func.
+- deg/rad - Convert between radians and degrees.
+- ln - Natural log of something.
+- log - Base 10 log of something.
+- sqrt - Square root.
+- Cross - Cross product of 2 vectors. Length must me 2 or 3. 2 has implicit 1 in the z lane.
+- Dot - Dot product of 2 vectors.
+- Normalize - Change a vectors length to be 1.
+- Length - Get the length of a vector.
+- Round - Rounds a number to the nearest whole number.
+- Floor - Round a number down.
+- Ceiling - Rounds a number up.
+- Endian - Flip flops the endianness of a number. It finds the smallest number of bytes that can hold a number (2, 4, 8) and byte swaps that.
+- Lerp - lerp{{0;1;0};{0;2;0};0.5} = {0; 1.5; 0} Linear interpolation.
