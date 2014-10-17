@@ -6,6 +6,7 @@ Hex - 0x0123456789abcdef = 81,985,529,216,486,895 _case insensitive_<br/>
 Binary - 0b0100101 = 37 <br/>
 Scientific - 20e2 = 2,000 _case insensitive_<br/>
 <br/>
+You can use () or [] as parenthesis. Technically {} works as parenthesis if you don't have a semicolon in there.<br/>
 There is also a setting to make the ^ operator be either xor or raised to a power.<br/>
 2^2 = 4 or 2**2 = 4<br/>
 Or when doing xor<br/>
