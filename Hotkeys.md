@@ -10,6 +10,9 @@
 - Ctrl + Shift + 'c' - Copy all rows.
 - Ctrl + Shift + 'v' - Paste a new row per new line in your clipboard.
 - Escape - Does what the key says. Escapes the abyss that is the calculator.
+- Ctrl + Shift + Del - Clear all fields in the calculator.
+- Click on answer - Copies the answer into the clipboard.
+
 
 ## Characters
 An like a curveball out of left field for a birdie in the endzone character replacements are showing up on the hotkeys wiki page. So special strings will be replaced with special characters. So funky, so good for math, so fancy.
