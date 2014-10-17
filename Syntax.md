@@ -11,6 +11,8 @@ There is also a setting to make the ^ operator be either xor or raised to a powe
 Or when doing xor<br/>
 2^1 = 3<br/>
 2**1 = 2 always.
+<br/>
+~ does binary negation also.<br/>
 
 ## Commas
 You can use commas wherever you want, they just get dropped.<br/>
