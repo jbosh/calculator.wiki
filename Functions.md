@@ -14,3 +14,5 @@
 - ceiling - Rounds a number up.
 - endian - Flip flops the endianness of a number. It finds the smallest number of bytes that can hold a number (2, 4, 8) and byte swaps that.
 - lerp - lerp{{0;1;0};{0;2;0};0.5} = {0; 1.5; 0} Linear interpolation.
+- vset_lane - Sets a lane of a vector. Arguments are {vector; index; value}. Returns the new vector with the set lane.
+- vget_lane - Gets a lane of a vector. Arguments are {vector; index}. Returns that lane.
