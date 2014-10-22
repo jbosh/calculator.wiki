@@ -11,12 +11,14 @@ OS X: Don't know, somewhere <br/>
 Every file in this directory is read at load time. The name of the file will become the name of the scripts. For example a file named `add5.txt` in the scripts directory will turn into the function "add5" in the calculator. The input to the function is a variable named "value".
 
 ### Examples
-add5.txt - adds 5 to the input Usage: `add5(2)` becomes 7.
+add5.txt - adds 5 to the input.<br/>
+Usage: `add5(2)` becomes 7.
 ```
 value + 5
 ```
 
-_mm_cmpgt_ps.txt - yeah, we're going simd on this next one. [MS Link](http://msdn.microsoft.com/en-us/library/11dy102s(v=vs.90).aspx). This one has examples of using variables.
+_mm_cmpgt_ps.txt - yeah, we're going simd on this next one. [MS Link](http://msdn.microsoft.com/en-us/library/11dy102s(v=vs.90).aspx). This one has examples of using variables.<br/>
+Usage: `_mm_cmpgt_ps{{0;1;2;3};{3;2;1;0}}` becomes {0;0;0xFFFFFFFF;0xFFFFFFFF}.
 ```
 v0 = vget_lane{value; 0}
 v1 = vget_lane{value; 1}
