@@ -15,6 +15,15 @@ Or when doing xor<br/>
 <br/>
 ~ does binary negation also.<br/>
 
+### Ternary Operator
+For those of you from C++ land, you know about the ternary operator. `a ? b : c` is the syntax. [Wikipedia link](http://en.wikipedia.org/wiki/?:).
+```c
+if (a)
+  return b
+else
+  return c
+```
+
 ## Commas
 You can use commas wherever you want, they just get dropped.<br/>
 20,10381401 = 20,103,813,01 = 2,010,381,301 <br/>
