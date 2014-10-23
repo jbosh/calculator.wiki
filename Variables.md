@@ -19,3 +19,4 @@ These are variables that have default meaning. You can override them with your o
 | kb       | 1024        | Explains itself.                      |
 | mb       | 1024 * 1024 | Wow that's a lot of kilobytes.        |
 | gb       | 1024 * 1024 * 1024 | Gigabytes.                     |
+| k        | 1000        | So you can type 1k instead of 1000    |
