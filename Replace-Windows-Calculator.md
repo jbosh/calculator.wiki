@@ -1,3 +1,5 @@
+*See [helpdeskgeek.com](http://helpdeskgeek.com/windows-7/windows-7-how-to-delete-files-protected-by-trustedinstaller/) if something goes wrong.*
+
 You can replace the Windows calculator if you want.
 
 Then you can hit the Windows Key and then type 'calc' and the calculator is up.
