@@ -13,6 +13,7 @@
 - Ctrl + Shift + Del - Clear all fields in the calculator.
 - Click on answer - Copies the answer into the clipboard.
 - Middle click answer - Cycle through hex, decimal, binary, scientific.
+- Ctrl + ']' - Move cursor to paired brace.
 
 
 ## Characters
