@@ -19,3 +19,5 @@ You can add a suffix to the end of a formula to change the format.
 * ,b - Binary
 * ,s - Standard
 * ,e - Scientific
+
+You can also right click on an answer and change the format.
