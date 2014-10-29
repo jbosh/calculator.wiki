@@ -1,5 +1,5 @@
-### Options Menu
-Press F2 to open.
+### Options Menu (F2)
+
 * **Always on top**
     * Calculator window will always be on top of other windows.
 * **Regular Rounding**
