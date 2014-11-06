@@ -38,8 +38,6 @@ result = vset_lane{result; 3; w0 > w1 ? 0xffffffff : 0}
 ```
 
 ### Quick Scripts
-You can now just write scripts in line.
-
-`func=>value + 5` creates a function called `func` that adds 5 to the value passed in.
-
+You can now just write scripts in line.<br/>
+`func=>value + 5` creates a function called `func` that adds 5 to the value passed in.<br/>
 `func(4)` becomes 9.
