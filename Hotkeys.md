@@ -15,6 +15,7 @@
 - `Middle click answer` - Cycle through hex, decimal, binary, scientific.
 - `Right click answer` - Options menu for **output formatting**. See [[Formatting]] for more info.
 - `Ctrl + ']'` - Move cursor to paired brace.
+- `Ctrl + ','` - Toggle thousands separator on current row.
 
 
 ## Characters
