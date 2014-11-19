@@ -16,6 +16,9 @@
 - `Right click answer` - Options menu for **output formatting**. See [[Formatting]] for more info.
 - `Ctrl + ']'` - Move cursor to paired brace.
 - `Ctrl + ','` - Toggle thousands separator on current row.
+- `Ctrl + 'd'` - Duplicate current row.
+- `Ctrl + Shift + '+'` - Insert row after current row.
+- `Ctrl + Shift + '-'` - Delete current row.
 
 
 ## Characters
