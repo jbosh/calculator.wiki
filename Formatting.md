@@ -20,4 +20,9 @@ You can add a suffix to the end of a formula to change the format.
 * ,s - Standard
 * ,e - Scientific
 
+You can even add a number on the end of that to change rounding.
+* ,x2 - Hex rounded to 2 places
+* ,s-1 - Standard with no rounding
+* ,s3 - Standard rounded to 3 places
+
 You can also right click on an answer and change the format.
