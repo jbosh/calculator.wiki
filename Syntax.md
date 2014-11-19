@@ -29,6 +29,10 @@ You can use commas wherever you want, they just get dropped.<br/>
 `20,10381401` = 20,103,813,01 = 2,010,381,301 <br/>
 `0x10424984` = 0x1042,4984<br/>
 
+Similarly C++11 syntax works.<br/>
+For example `1'200'301` == `1,200,301`
+
+
 ## Implicit Parentheses
 Sometimes parentheses are generated for you.<br/>
 Say you're halfway through typing and you wanna multiply something by a big number at the end.<br/>
