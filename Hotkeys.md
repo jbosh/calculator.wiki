@@ -9,7 +9,7 @@
 - `Ctrl + 'n'` - New calculator window.
 - `Ctrl + Shift + 'c'` - Copy all rows.
 - `Ctrl + Shift + 'v'` - Paste a new row per new line in your clipboard.
-- 'Enter' - New row.
+- `Enter` - New row.
 - `Escape` - Does what the key says. Escapes the abyss that is the calculator.
 - `Ctrl + Shift + Del` - Clear all fields in the calculator.
 - `Click answer` - Copies the answer into the clipboard.
