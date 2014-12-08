@@ -25,4 +25,7 @@ You can even add a number on the end of that to change rounding.
 * ,s-1 - Standard with no rounding
 * ,s3 - Standard rounded to 3 places
 
+There is also now auto units. Notice the binary, hex, standard, etc... prefix is required.
+* ,s<m> - Convert units to meters.
+* ,s<kg> - Convert units to kg.
 You can also right click on an answer and change the format.
