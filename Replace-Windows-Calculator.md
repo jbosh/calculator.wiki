@@ -1,3 +1,4 @@
+# Windows 7
 *See [helpdeskgeek.com](http://helpdeskgeek.com/windows-7/windows-7-how-to-delete-files-protected-by-trustedinstaller/) if something goes wrong.*
 
 You can replace the Windows calculator if you want.
@@ -27,3 +28,8 @@ Give full control to yourself. Hit okay.
 ![](https://raw.githubusercontent.com/jbosh/calculator_wiki/master/Calc%20Install/Rename.PNG)
 
 Rename that shit to `calc.exe.bak`. Put Calculator.exe (this project) into calc.exe. Installation complete.
+
+# Windows 10
+1. Open powershell (as administrator)
+2. `Get-AppxPackage *windowscalculator* | Remove-AppxPackage`
+3. Restart computer
